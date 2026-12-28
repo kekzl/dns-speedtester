@@ -1,6 +1,6 @@
 services:
   dns-speedtest:
-    image: python:3.13-slim
+    image: python:3.15-slim
     # host-Netz: kein Docker-NAT zwischen Messung und Uplink
     network_mode: host
     working_dir: /app
